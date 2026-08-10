@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="800" height="450" fill="#11151C"/>
+  <circle cx="400" cy="225" r="180" fill="none" stroke="rgba(230,57,70,0.15)" stroke-width="2"/>
+  <text x="400" y="160" text-anchor="middle" fill="#E63946" font-family="Bebas Neue, sans-serif" font-size="64" letter-spacing="4">PORSCHE 911 CARRERA</text>
+  <text x="400" y="210" text-anchor="middle" fill="#F5F7FA" font-family="Inter, sans-serif" font-size="20" font-weight="700">1964 • SPOR OTOMOBİL REFERANSI</text>
+  <text x="400" y="260" text-anchor="middle" fill="#9AA4B2" font-family="Inter, sans-serif" font-size="14">Stuttgart, Almanya • 130 HP Boxer-6 • 210 km/s</text>
+  <path d="M 200,320 Q 400,350 600,320" stroke="#E63946" stroke-width="3" fill="none"/>
+</svg>

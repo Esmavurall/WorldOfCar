@@ -1948,6 +1948,6 @@ export const CARS = [
   }
 ].map(car => ({
   ...car,
-  image: `./src/assets/images/${car.id}.jpg`
+  image: `./assets/images/${car.id}.jpg`
 }));
 
