@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Otomobil Tarihçesi - WorldOfCar Kataloğu</title>
+  <meta name="description" content="1886 Benz Patent Motorwagen'den seri üretim devrimine, kaslı Amerikan araçlarından süper otomobillere ve elektrikli geleceğe otomotiv tarihinin tüm dönemleri." />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="./src/css/style.css" />
+  <link rel="stylesheet" href="./src/css/animations.css" />
+</head>
+<body class="bg-[#07090D] text-[#F5F7FA] min-h-screen flex flex-col font-sans antialiased">
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-40 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-red-900 p-0.5 shadow-lg red-glow">
+          <div class="w-full h-full bg-[#07090D] rounded-[10px] flex items-center justify-center font-heading text-xl font-extrabold text-red-500">WOC</div>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-heading text-2xl tracking-wider font-bold gradient-text-red leading-none">WORLD OF CAR</span>
+          <span class="text-[9px] text-slate-400 font-semibold tracking-widest uppercase">Automotive Catalog</span>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link text-sm font-semibold text-slate-300 hover:text-red-500 transition-colors">Ana Sayfa</a>
+        <a href="cars.html" class="nav-link text-sm font-semibold text-slate-300 hover:text-red-500 transition-colors">Arabalar</a>
+        <a href="history.html" class="nav-link text-sm font-semibold text-slate-300 hover:text-red-500 transition-colors">Tarihçe</a>
+        <a href="favorites.html" class="nav-link text-sm font-semibold text-slate-300 hover:text-red-500 transition-colors">Favoriler</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <button class="search-modal-trigger p-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-white" aria-label="Arama Yap">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </button>
+        <button id="theme-toggle-btn" class="p-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-white" aria-label="Görünüm Değiştir">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+        </button>
+        <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-menu-drawer" class="fixed inset-y-0 right-0 z-50 w-80 bg-[#07090D] border-l border-slate-800 p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-300 shadow-2xl">
+    <div>
+      <div class="flex items-center justify-between mb-8">
+        <span class="font-heading text-xl font-bold text-red-500">WOC MENÜ</span>
+        <button id="mobile-menu-close" class="p-2 text-slate-400 hover:text-white">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="flex flex-col gap-5">
+        <a href="index.html" class="text-lg font-bold text-slate-200 hover:text-red-500">Ana Sayfa</a>
+        <a href="cars.html" class="text-lg font-bold text-slate-200 hover:text-red-500">Arabalar Kataloğu</a>
+        <a href="history.html" class="text-lg font-bold text-slate-200 hover:text-red-500">Otomobil Tarihçesi</a>
+        <a href="favorites.html" class="text-lg font-bold text-slate-200 hover:text-red-500">Favorilerim</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HISTORY CONTAINER -->
+  <main class="flex-grow pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto w-full">
+    
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <div class="inline-flex items-center gap-2 text-xs font-bold text-red-500 uppercase tracking-widest mb-2">
+        <span class="w-2 h-2 rounded-full bg-red-500"></span>
+        <span>OTOMOTİV EVRİMİ ZAMAN TÜNELİ</span>
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-heading font-bold text-slate-100 mb-4">
+        140 Yıllık Otomobil Tarihi
+      </h1>
+      <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+        1886 yılından günümüze uzanan otomobil tarihinin dönüm noktaları, teknolojik kırılmaları, ikonik modelleri ve geleceğin otonom araç konseptleri.
+      </p>
+    </div>
+
+    <!-- Timeline Eras Container -->
+    <div id="history-eras-list" class="relative">
+      <!-- Rendered via src/js/history-page.js -->
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#07090D] border-t border-slate-800 text-slate-400 py-12 px-4 sm:px-6 lg:px-8 mt-auto">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+      <p>&copy; <span id="current-year">2026</span> WorldOfCar Platform. Esma Vural tarafından geliştirildi.</p>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-red-400">Ana Sayfa</a>
+        <a href="cars.html" class="hover:text-red-400">Arabalar</a>
+        <a href="favorites.html" class="hover:text-red-400">Favoriler</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Search Modal Popup -->
+  <div id="global-search-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-start justify-center pt-20 px-4">
+    <div class="w-full max-w-2xl bg-slate-900 border border-slate-800 rounded-3xl p-6 shadow-2xl metallic-card">
+      <div class="flex items-center justify-between gap-4 mb-4 pb-4 border-b border-slate-800">
+        <div class="flex items-center gap-3 w-full">
+          <svg class="w-6 h-6 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <input id="global-search-input" type="text" placeholder="Otomobil markası, model, ülke..." class="w-full bg-transparent text-slate-100 placeholder-slate-500 text-lg font-medium focus:outline-none" />
+        </div>
+        <button id="search-modal-close" class="p-2 text-slate-400 hover:text-white">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="global-search-results" class="max-h-96 overflow-y-auto space-y-2 pr-1"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="./src/js/main.js"></script>
+  <script type="module" src="./src/js/history-page.js"></script>
+</body>
+</html>
